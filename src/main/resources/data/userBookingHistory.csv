@@ -1,0 +1,38 @@
+userBookingHistoryId,userId,firstName,lastName,email,phone,reservationId,passengers,numOfSeats,seats,reservationStatus,paymentStatus,flightNo,airlineCompany,departureCity,destinationCity,departureTime,price,estimatedTotalPrice
+1,1,andrei,popescu,andrei.popescu@example.com,+40720123456,1,andrei popescu,1,1A,PENDING,UNPAID,FL1000,AirlineA,Bucharest,Paris,2025-05-21T14:10:45,150.0,150.0
+2,2,elena,ionescu,elena.ionescu@example.com,+40720123457,2,elena ionescu; elena ionescu,2,1A; 1B,CONFIRMED,PAID,FL1001,AirlineB,Cluj,London,2025-05-20T09:12:30,200.0,400.0
+3,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,3,mihai georgescu,1,1A,CANCELED,FAILED,FL1002,AirlineC,Timisoara,Munich,2025-05-19T11:30:00,180.0,180.0
+4,4,ana,marinescu,ana.marinescu@example.com,+40720123459,4,ana marinescu; ana marinescu; ana marinescu,3,1A; 1B; 1C,CONFIRMED,PAID,FL1004,AirlineD,Iasi,Rome,2025-05-21T10:00:00,220.0,660.0
+5,5,ionut,stan,ionut.stan@example.com,+40720123460,5,ionut stan; ionut stan,2,1A; 1B,PENDING,UNPAID,FL1005,AirlineE,Sibiu,Amsterdam,2025-05-23T08:45:00,170.0,340.0
+6,6,ioana,voicu,ioana.voicu@example.com,+40720123461,6,ioana voicu,1,1A,CONFIRMED,PAID,FL1006,AirlineF,Brasov,Barcelona,2025-05-18T13:15:00,210.0,210.0
+7,1,andrei,popescu,andrei.popescu@example.com,+40720123456,7,andrei popescu; andrei popescu,2,1A; 1B,CONFIRMED,PAID,FL1007,AirlineG,Cluj,Paris,2025-05-21T12:30:00,190.0,380.0
+8,2,elena,ionescu,elena.ionescu@example.com,+40720123457,8,elena ionescu,1,1A,CANCELED,REFUNDED,FL1008,AirlineH,Bucharest,Venice,2025-05-20T14:00:00,160.0,160.0
+9,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,9,mihai georgescu,1,1A,PENDING,FAILED,FL1009,AirlineI,Iasi,London,2025-05-21T15:00:00,175.0,175.0
+10,4,ana,marinescu,ana.marinescu@example.com,+40720123459,10,ana marinescu; ana marinescu,2,1A; 1B,CONFIRMED,PAID,FL1010,AirlineJ,Suceava,Madrid,2025-05-22T10:00:00,230.0,460.0
+11,5,ionut,stan,ionut.stan@example.com,+40720123460,11,ionut stan; ionut stan,2,1A; 1B,PENDING,UNPAID,FL1011,AirlineK,Bucuresti,Praga,2025-05-19T09:00:00,180.0,360.0
+12,6,ioana,voicu,ioana.voicu@example.com,+40720123461,12,ioana voicu; ioana voicu; ioana voicu,3,1A; 1B; 1C,CANCELED,FAILED,FL1012,AirlineL,Cluj,Viena,2025-05-21T08:00:00,210.0,630.0
+13,1,andrei,popescu,andrei.popescu@example.com,+40720123456,13,andrei popescu,1,1A,CONFIRMED,PAID,FL1015,AirlineM,Iasi,Berlin,2025-05-22T17:00:00,220.0,220.0
+14,2,elena,ionescu,elena.ionescu@example.com,+40720123457,14,elena ionescu; elena ionescu,2,1A; 1B,PENDING,UNPAID,FL1016,AirlineN,Sibiu,Lisabona,2025-05-23T12:00:00,190.0,380.0
+15,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,15,mihai georgescu,1,1A,CANCELED,FAILED,FL1017,AirlineO,Brasov,Dublin,2025-05-22T13:00:00,175.0,175.0
+16,4,ana,marinescu,ana.marinescu@example.com,+40720123459,16,ana marinescu; ana marinescu,2,1A; 1B,CONFIRMED,PAID,FL1020,AirlineP,Suceava,Viena,2025-05-21T11:00:00,210.0,420.0
+17,5,ionut,stan,ionut.stan@example.com,+40720123460,17,ionut stan; ionut stan; ionut stan,3,1A; 1B; 1C,PENDING,UNPAID,FL1021,AirlineQ,Bucuresti,Paris,2025-05-22T16:00:00,220.0,660.0
+18,6,ioana,voicu,ioana.voicu@example.com,+40720123461,18,ioana voicu,1,1A,CONFIRMED,PAID,FL1022,AirlineR,Cluj,Amsterdam,2025-05-20T13:00:00,190.0,190.0
+19,1,andrei,popescu,andrei.popescu@example.com,+40720123456,19,andrei popescu; andrei popescu,2,1A; 1B,CANCELED,REFUNDED,FL1023,AirlineS,Iasi,Londra,2025-05-19T15:00:00,180.0,360.0
+20,2,elena,ionescu,elena.ionescu@example.com,+40720123457,20,elena ionescu,1,1A,CONFIRMED,PAID,FL1024,AirlineT,Sibiu,Barcelona,2025-05-21T09:30:00,210.0,210.0
+21,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,21,mihai georgescu; mihai georgescu,2,1A; 1B,PENDING,UNPAID,FL1025,AirlineU,Brasov,Madrid,2025-05-20T12:00:00,170.0,340.0
+22,4,ana,marinescu,ana.marinescu@example.com,+40720123459,22,ana marinescu,1,1A,CONFIRMED,PAID,FL1026,AirlineV,Bucuresti,Venetia,2025-05-23T10:00:00,220.0,220.0
+23,5,ionut,stan,ionut.stan@example.com,+40720123460,23,ionut stan; ionut stan,2,1A; 1B,CANCELED,FAILED,FL1027,AirlineW,Cluj,Roma,2025-05-21T16:00:00,190.0,380.0
+24,6,ioana,voicu,ioana.voicu@example.com,+40720123461,24,ioana voicu; ioana voicu; ioana voicu,3,1A; 1B; 1C,PENDING,UNPAID,FL1028,AirlineX,Iasi,Berlin,2025-05-20T11:00:00,180.0,540.0
+25,1,andrei,popescu,andrei.popescu@example.com,+40720123456,25,andrei popescu,1,1A,CONFIRMED,PAID,FL1029,AirlineY,Suceava,Londra,2025-05-22T10:30:00,230.0,230.0
+26,2,elena,ionescu,elena.ionescu@example.com,+40720123457,26,elena ionescu; elena ionescu,2,1A; 1B,PENDING,FAILED,FL1030,AirlineZ,Bucuresti,Munchen,2025-05-21T13:30:00,200.0,400.0
+27,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,27,mihai georgescu,1,1A,CONFIRMED,PAID,FL1031,AirlineAA,Cluj,Riga,2025-05-20T15:30:00,175.0,175.0
+28,4,ana,marinescu,ana.marinescu@example.com,+40720123459,28,ana marinescu; ana marinescu,2,1A; 1B,CANCELED,REFUNDED,FL1033,AirlineBB,Iasi,Viena,2025-05-21T17:30:00,210.0,420.0
+29,5,ionut,stan,ionut.stan@example.com,+40720123460,29,ionut stan; ionut stan,2,1A; 1B,PENDING,UNPAID,FL1034,AirlineCC,Brasov,Madrid,2025-05-22T09:45:00,190.0,380.0
+30,6,ioana,voicu,ioana.voicu@example.com,+40720123461,30,ioana voicu,1,1A,CONFIRMED,PAID,FL1036,AirlineDD,Bucuresti,Paris,2025-05-19T14:00:00,210.0,210.0
+31,1,andrei,popescu,andrei.popescu@example.com,+40720123456,31,andrei popescu; andrei popescu; andrei popescu,3,1A; 1B; 1C,CANCELED,FAILED,FL1037,AirlineEE,Cluj,Lisabona,2025-05-23T08:15:00,230.0,690.0
+32,2,elena,ionescu,elena.ionescu@example.com,+40720123457,32,elena ionescu,1,1A,PENDING,UNPAID,FL1038,AirlineFF,Iasi,Munchen,2025-05-20T08:30:00,180.0,180.0
+33,3,mihai,georgescu,mihai.georgescu@example.com,+40720123458,33,mihai georgescu; mihai georgescu,2,1A; 1B,CONFIRMED,PAID,FL1040,AirlineGG,Sibiu,Viena,2025-05-18T18:00:00,190.0,380.0
+34,4,ana,marinescu,ana.marinescu@example.com,+40720123459,34,ana marinescu; ana marinescu,2,1A; 1B,CANCELED,FAILED,FL1042,AirlineHH,Brasov,Amsterdam,2025-05-19T11:15:00,210.0,420.0
+35,5,ionut,stan,ionut.stan@example.com,+40720123460,35,ionut stan,1,1A,PENDING,UNPAID,FL1044,AirlineII,Bucuresti,Venetia,2025-05-21T10:00:00,180.0,180.0
+36,6,ioana,voicu,ioana.voicu@example.com,+40720123461,36,ioana voicu,1,1A,CONFIRMED,PAID,FL1046,AirlineJJ,Cluj,London,2025-05-22T07:30:00,220.0,220.0
+37,1,andrei,popescu,andrei.popescu@example.com,+40720123456,37,andrei popescu; andrei popescu,2,1A; 1B,CANCELED,FAILED,FL1048,AirlineKK,Iasi,Roma,2025-05-20T16:30:00,150.0,150.0
